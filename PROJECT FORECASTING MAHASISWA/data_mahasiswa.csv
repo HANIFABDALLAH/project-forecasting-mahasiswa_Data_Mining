@@ -1,0 +1,16 @@
+nim,gender,prodi,semester,studi_jam_per_minggu,tingkat_kehadiran_persen,persentase_tugas_dikumpulkan,nilai_kuis_rata,nilai_uts,nilai_uas,ipk,lama_studi_semester,lulus_tepat_waktu
+G211250001,Laki-laki,Teknik Informatika,8,20,95,100,90,88,92,3.75,8,1
+G211250002,Perempuan,Teknik Informatika,8,15,90,95,85,87,90,3.55,8,1
+G211250003,Laki-laki,Sistem Informasi,10,10,80,85,75,78,80,3.10,10,0
+G211250004,Perempuan,Sistem Informasi,8,18,92,95,88,90,91,3.65,8,1
+G211250005,Laki-laki,Teknik Informatika,12,8,70,75,68,72,70,2.80,12,0
+G211250006,Perempuan,Teknik Informatika,8,22,98,100,95,93,96,3.90,8,1
+G211250007,Laki-laki,Sistem Informasi,10,12,85,90,80,82,84,3.25,10,0
+G211250008,Perempuan,Sistem Informasi,8,16,93,95,87,89,90,3.60,8,1
+G211250009,Laki-laki,Teknik Informatika,12,9,75,80,70,73,75,2.95,12,0
+G211250010,Perempuan,Teknik Informatika,8,19,96,100,92,91,94,3.80,8,1
+G211250011,Laki-laki,Sistem Informasi,10,14,88,90,83,85,86,3.40,10,0
+G211250012,Perempuan,Sistem Informasi,8,21,97,100,94,92,95,3.85,8,1
+G211250013,Laki-laki,Teknik Informatika,12,7,68,70,65,69,68,2.70,12,0
+G211250014,Perempuan,Teknik Informatika,8,17,91,95,86,88,89,3.55,8,1
+G211250015,Laki-laki,Sistem Informasi,10,11,82,85,77,79,81,3.15,10,0
